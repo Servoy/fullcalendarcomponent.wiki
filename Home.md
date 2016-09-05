@@ -8,6 +8,7 @@ Read the documentation on the Fullcalendar Component at https://wiki.servoy.com/
 
 # Quick Start
 To add the FullCalendar Component package in your Servoy solution or Servoy module open the Servoy Developer IDE and download the FullCalendar Component from the Web Package Manager (the Web Package Manager is accessible from the context menu of the Web Components node of your solution).  The component will be available on the palette of the form designer to be easily dragged and drop into your form. The component has to be initialized programmatically using the fullcalendar constructor available from the element's API.
+
 NOTE: make sure the calendar component in form has the element name set.
 
 ```javascript
