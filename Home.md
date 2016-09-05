@@ -1,6 +1,6 @@
 # Introduction
-The component provides a full-sized, drag & drop event calendar 
-The component is based on the JQuery fullcalendar library, version 2.6.1
+The component provides a full-sized, drag & drop event calendar.
+The component is based on the JQuery fullcalendar library, version 2.6.1.
 The calendar component is a 1-to-1 implementation of the fullcalendar library. For documentation you can referer to the fullcalendar v2 docs available at http://fullcalendar.io/docs/.
 
 # Documentation
