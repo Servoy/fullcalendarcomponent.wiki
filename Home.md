@@ -26,6 +26,8 @@ The options object contains the calendar properties; see the fullcalendar docs f
 Set the eventSources options to feed the calendar with Event Source Objects. Event Sources will populate the calendat with Event objects.
 Call the FullCalendar constructor for the same element to destroy and recreate the Calendar.
 
-# Demo
+# Demo Solution
 You can download and Fullcalendar Component [demo solution](https://github.com/Servoy/fullcalendarcomponent/releases/download/v1.0.0/fullcalendarComponent.demo.servoy) and import it into your workspace as a Servoy solution. The demo solution fetches events from a database called 'fullcalendar'; metadata for all database entities are included.
 Before importing the solution create a new database called 'fullcalendar', then allow the import of metadata during import procedure.
+
+Note: the Fullcalendar component is not included in the demo solution export. Once the demo solution is successfully imported into your workspace, open the Web Package Manager to add the Fullcalendar Component.
