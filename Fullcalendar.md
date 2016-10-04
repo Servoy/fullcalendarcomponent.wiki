@@ -21,8 +21,8 @@ var calendar = elements.fullcalendarElementName.fullCalendar(options);</pre>
 
 # Calendar Options
 
-The `options` object contains the calendar properties; see the [fullcalendar docs](http://fullcalendar.io/docs/) for available properties. All the properties are optional.
-Set the eventSources options to feed the calendar with [Event Source](http://fullcalendar.io/docs/event_data/Event_Source_Object/) Objects. Event Sources will populate the calendat with [Event](http://fullcalendar.io/docs/event_data/Event_Object/) objects.
+The `options` object contains the calendar properties; see the [fullcalendar docs](http://fullcalendar.io/docs/) for available properties. All the properties are optional.  
+Set the eventSources options to feed the calendar with [Event Source](http://fullcalendar.io/docs/event_data/Event_Source_Object/) Objects. Event Sources will populate the calendat with [Event](http://fullcalendar.io/docs/event_data/Event_Object/) objects.  
 Call the FullCalendar constructor for the same element to destroy and recreate the Calendar.
 Read more about Event and Event Sources at [Fullcalendar Events](https://wiki.servoy.com/display/WEB/Fullcalendar+Events).
 
@@ -62,15 +62,11 @@ The calendar component offers several events handlers. You can register to the c
 
 **Parameters**
 
-<div class="sIndent">
-
-{Date} start - start date of the selected area
-{Date} end - end date of the selected area
-{[JSEvent](https://wiki.servoy.com/display/DOCS/JSEvent)} event - the event that triggered the action
-{Object} view - the calendar view object
+{Date} start - start date of the selected area  
+{Date} end - end date of the selected area  
+{JSEvent} event - the event that triggered the action  
+{Object} view - the calendar view object  
 {Object} resource - the selected resource (scheduler feature only)
-
-</div>
 
 #### onDayClick
 
@@ -78,14 +74,10 @@ The calendar component offers several events handlers. You can register to the c
 
 **Parameters**
 
-<div class="sIndent">
-
-{Date} date - the clicked date
-{[JSEvent](https://wiki.servoy.com/display/DOCS/JSEvent)} event - the event that triggered the action
-{Object} view - the calendar view object
+{Date} date - the clicked date  
+{JSEvent} event - the event that triggered the action  
+{Object} view - the calendar view object  
 {Object} resource - the selected resource (scheduler feature only)
-
-</div>
 
 #### onEventClick
 
@@ -93,41 +85,28 @@ The calendar component offers several events handlers. You can register to the c
 
 **Parameters**
 
-<div class="sIndent">
-
-{Object} eventObject - the calendar event the user has clicked on
-{[JSEvent](https://wiki.servoy.com/display/DOCS/JSEvent)} event - the event that triggered the action
+{Object} eventObject - the calendar event the user has clicked on  
+{JSEvent} event - the event that triggered the action  
 {Object} view - the calendar view object
-
-</div>
 
 #### onEventRightClick
 
-<div class="sIndent">The method that is executed when the user right clicks any event object rendered in the calendar.</div>
+The method that is executed when the user right clicks any event object rendered in the calendar.
 
 **Parameters**
 
-<div class="sIndent">
-
-{Object} eventObject - the calendar event the user has clicked on
-{[JSEvent](https://wiki.servoy.com/display/DOCS/JSEvent)} event - the event that triggered the action
-
-</div>
+{Object} eventObject - the calendar event the user has clicked on  
+{JSEvent} event - the event that triggered the action
 
 #### onEventDrop
 
-<div class="sIndent">The method that is executed when an event is dropped on the calendar.</div>
-
+The method that is executed when an event is dropped on the calendar.
 **Parameters**
 
-<div class="sIndent">
-
-{EventType} eventObject - the calendar event being dropped
-{Number} delta - the difference in time from the previous start time of the event
-{[JSEvent](https://wiki.servoy.com/display/DOCS/JSEvent)} event - the event that triggered the action
-{Object} view - the calendar view object 
-
-</div>
+{EventType} eventObject - the calendar event being dropped  
+{Number} delta - the difference in time from the previous start time of the event  
+{JSEvent} event - the event that triggered the action  
+{Object} view - the calendar view object
 
 #### onEventResize
 
@@ -135,33 +114,23 @@ The calendar component offers several events handlers. You can register to the c
 
 **Parameters**
 
-<div class="sIndent">
-
-{EventType} eventObject - the calendar event being resized
-{Number} delta - the difference in time from the previous end time of the event
-{[JSEvent](https://wiki.servoy.com/display/DOCS/JSEvent)} event - the event that triggered the action
-{Object} view - the calendar view object 
-
-</div>
+{EventType} eventObject - the calendar event being resized  
+{Number} delta - the difference in time from the previous end time of the event  
+{JSEvent} event - the event that triggered the action  
+{Object} view - the calendar view object
 
 # Fullcalendar Property Summary
 
 #### styleClass
 
-<div class="sIndent">The name of the style class that should be applied to this component.</div>
+The name of the style class that should be applied to this component.
 
 #### tooltipExpression
 
-<div class="sIndent">
-
-<span style="color: rgb(68,68,68);">The text expression to be shown as a tooltip when hovering on the calendar events. Use double curly brackets to evaluate _{{propertyName}}_ the event's properties</span>
-
-</div>
+The text expression to be shown as a tooltip when hovering on the calendar events. Use double curly brackets to evaluate {{propertyName}} the event's properties
 
 **Example**
 
-<div class="sIndent">
-
-This is the event title:<b>{{title}}</b><br/>The event starts at: {{start}} <br/>Description: {{data.description}} 
-
-</div>
+<pre>
+This is the event title:{{title}}. The event starts at: {{start}}. Description: {{data.description}} 
+</pre>
