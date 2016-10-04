@@ -15,7 +15,9 @@ See the Calendar Resources section for detailed documentation about the Schedule
 ## Annotations
 
 Annotations Object are placed on the Agenda views slots. Use annotations to mark a specific timeslot and to change background color for the specified period.  
+
 The annotations objects are deprecated in the NG version of the calendar component. Instead of annotations object the developer can use the calendar option businessHours or add to the calendar event objects as background events.   
+
 The businessHours is used to emphasizes a specific time block in the agenda views. The businessHours is defined as a JSON object which may have any of the following properties
 
 **start** The date/time the businessHours begins  
