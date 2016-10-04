@@ -73,7 +73,11 @@ var options = {
 		nowIndicator: true
 }
 elements.calendarElementName.fullcalendar(options);
+</pre>
+
 Use CSS to style the .fc-now-indicator border-color and change the timeline color
+
+<pre>
 CSS to customize timeline
 .fc-now-indicator {
 	border-color: blue;
