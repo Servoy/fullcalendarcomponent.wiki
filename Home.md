@@ -16,8 +16,9 @@ To add the FullCalendar Component package in your Servoy solution or Servoy modu
 NOTE: make sure the calendar component in form has the element name set.
 
 ```javascript
+/** @type {svy-fullcalendar.FullCalendarOptions} */
 var options = {
-        eventSources: [ events: [{ title: "lunch event", start: new Date() }]],
+        eventSources: [ {events: [{ title: "lunch event", start: new Date() }]}],
 		selectable: true,
 		editable: true,
 		defaultView: 'agendaWeek',
