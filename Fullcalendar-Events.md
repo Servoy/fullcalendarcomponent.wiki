@@ -39,7 +39,7 @@ The Calendar component differentiates between different EventSource Types, depen
 
 <pre class="syntaxhighlighter-pre" data-syntaxhighlighter-params="brush: jscript; gutter: false; theme: Eclipse" data-theme="Eclipse">// ArrayEventSourceType sample
 /**
- * @type {scopes.svyFullCalendar.ArrayEventSourceType}
+ * @type {svy-fullcalendar.EventSourceType}
  */
 var arrayEventSource = {
 	events: [{
@@ -52,7 +52,7 @@ var arrayEventSource = {
 
 // FunctionEventSourceType sample
 /**
- * @type {scopes.svyFullCalendar.FunctionEventSourceType}
+ * @type {svy-fullcalendar.EventSourceType}
  */
 var functionEventSource = {
 	events: fetchFunction,
@@ -61,16 +61,16 @@ var functionEventSource = {
 	ignoreTimezone: false
 };
 
-/* 
+/** 
  * @param {Date} start
  * @param {Date} end
  * @param {Object<String>} [data] optional object to be used as filter parameters in fetching events
 */ 
 function fetchFunction(start, end, data) {
- var foundset = databaseManager.getFoundset("db:/yourserver/yourtable");
+ var foundset = databaseManager.getFoundSet("db:/yourserver/yourtable");
  // search data based on your search criteria
-    if (foundset.find) {
-		foundset.location = data.search
+    if (foundset.find()) {
+		if (data.search) foundset.location = data.search
         foundset.start_date = '>= ' + utils.dateFormat(scopes.svyDateUtils.toStartOfDay(new Date(start)), 'dd/MM/yyyy HH:mm:ss') + '|dd/MM/yyyy HH:mm:ss';
 	    foundset.end_date = '<= ' + utils.dateFormat(scopes.svyDateUtils.toEndOfDay(new Date(end)), 'dd/MM/yyyy HH:mm:ss') + '|dd/MM/yyyy HH:mm:ss';
 		foundset.search();
