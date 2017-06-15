@@ -41,7 +41,7 @@ The Calendar component differentiates between different EventSource Types, depen
 /**
  * @type {scopes.svyFullCalendar.ArrayEventSourceType}
  */
-var arrayEventSource : {
+var arrayEventSource = {
 	events: [{
     	title: "source event",
 		start: new Date(),
@@ -56,7 +56,7 @@ var arrayEventSource : {
  */
 var functionEventSource = {
 	events: fetchFunction,
-	data: {search: 'Amsterdam'}
+	data: {search: 'Amsterdam'},
 	color: 'green',
 	ignoreTimezone: false
 };
