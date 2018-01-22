@@ -32,7 +32,7 @@ Set the eventSources options to feed the calendar with Event Source Objects. Eve
 Call the FullCalendar constructor for the same element to destroy and recreate the Calendar.
 
 # Demo Solution
-You can download and Fullcalendar Component [demo solution](https://github.com/Servoy/fullcalendarcomponent/releases/download/v1.0.0/fullcalendarComponent.demo.servoy) and import it into your workspace as a Servoy solution. The demo solution fetches events from a database called 'fullcalendar'; metadata for all database entities are included.
+You can download the Fullcalendar Component demo solution [fullcalendarComponent.demo.servoy](https://github.com/Servoy/fullcalendarcomponent/releases) and import it into your workspace as a Servoy solution. The demo solution fetches events from a database called 'fullcalendar'; metadata for all database entities are included.
 Before importing the solution create a new database called 'fullcalendar', then allow the import of metadata during import procedure.
 
 Note: the Fullcalendar component is not included in the demo solution export. Once the demo solution is successfully imported into your workspace, open the Web Package Manager to add the Fullcalendar Component.
