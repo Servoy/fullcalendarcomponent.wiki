@@ -21,8 +21,8 @@ var calendar = elements.fullcalendarElementName.fullCalendar(options);</pre>
 
 # Calendar Options
 
-The `options` object contains the calendar properties; see the [fullcalendar docs](http://fullcalendar.io/docs/) for available properties. All the properties are optional.  
-Set the eventSources options to feed the calendar with [Event Source](http://fullcalendar.io/docs/event_data/Event_Source_Object/) Objects. Event Sources will populate the calendat with [Event](http://fullcalendar.io/docs/event_data/Event_Object/) objects.  
+The `options` object contains the calendar properties; see the [fullcalendar docs](https://fullcalendar.io/docs/) for available properties. All the properties are optional.  
+Set the eventSources options to feed the calendar with [Event Source](https://fullcalendar.io/docs/event_data/Event_Source_Object/) Objects. Event Sources will populate the calendat with [Event](https://fullcalendar.io/docs/event_data/Event_Object/) objects.  
 Call the FullCalendar constructor for the same element to destroy and recreate the Calendar.
 Read more about Event and Event Sources at [Fullcalendar Events](https://wiki.servoy.com/display/WEB/Fullcalendar+Events).
 
@@ -132,5 +132,5 @@ The text expression to be shown as a tooltip when hovering on the calendar event
 **Example**
 
 <pre>
-This is the event title:{{title}}. The event starts at: {{start}}. Description: {{data.description}} 
+The text expression to be shown as a tooltip when hovering on the calendar events. Use double curly brackets to evaluate {{propertyName}} the event's properties. For non-standard properties, use {{extendedProps.yourPropertyName}}. See the [docs](https://fullcalendar.io/docs/event-object). 
 </pre>
