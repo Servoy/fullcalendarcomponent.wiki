@@ -127,10 +127,10 @@ The name of the style class that should be applied to this component.
 
 #### tooltipExpression
 
-The text expression to be shown as a tooltip when hovering on the calendar events. Use double curly brackets to evaluate {{propertyName}} the event's properties
+The text expression to be shown as a tooltip when hovering on the calendar events. Use double curly brackets to evaluate {{propertyName}} the event's properties. For non-standard properties, use {{extendedProps.yourPropertyName}}. See the [docs](https://fullcalendar.io/docs/event-object). 
 
 **Example**
 
 <pre>
-The text expression to be shown as a tooltip when hovering on the calendar events. Use double curly brackets to evaluate {{propertyName}} the event's properties. For non-standard properties, use {{extendedProps.yourPropertyName}}. See the [docs](https://fullcalendar.io/docs/event-object). 
+This is the event title:{{title}}. The event starts at: {{start}}. Description: {{extendedProps.data.description}} 
 </pre>
